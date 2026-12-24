@@ -1,0 +1,14 @@
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\bin\Debug\net8.0\ColaAtencion.exe
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\bin\Debug\net8.0\ColaAtencion.deps.json
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\bin\Debug\net8.0\ColaAtencion.runtimeconfig.json
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\bin\Debug\net8.0\ColaAtencion.dll
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\bin\Debug\net8.0\ColaAtencion.pdb
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.AssemblyInfoInputs.cache
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.AssemblyInfo.cs
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.csproj.CoreCompileInputs.cache
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.dll
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\refint\ColaAtencion.dll
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.pdb
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ColaAtencion.genruntimeconfig.cache
+C:\Users\cchacchi\source\repos\ColaAtencion\ColaAtencion\obj\Debug\net8.0\ref\ColaAtencion.dll
